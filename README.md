@@ -4,9 +4,9 @@
 
 <img align="right" src="assets/about-data-bars.gif" alt="Gráfico de barras monocromático animado representando o fluxo entre estruturação, transformação e geração de insights." width="320">
 
-Estudante do quarto semestre do Bacharelado em Sistemas de Informação na UNEX e estagiária em Análise de Dados na Expertizze Sucesso do Cliente.
+Estudante do quarto semestre do Bacharelado em Sistemas de Informação na UNEX, com experiência de estágio em Análise de Dados na Expertizze Sucesso do Cliente.
 
-Atuo na preparação, transformação e análise de dados, desenvolvendo fluxos de atualização, dashboards e indicadores para apoiar demandas operacionais e de negócio. Em meus projetos, aplico SQL, Power BI, DAX, Power Query, Excel e modelagem de dados em análises comerciais, logísticas e operacionais.
+Tenho experiência na preparação, transformação e análise de dados, com desenvolvimento de fluxos de atualização, dashboards e indicadores para apoiar demandas operacionais e de negócio. Em meus projetos, aplico SQL, Power BI, DAX, Power Query, Excel e modelagem de dados em análises comerciais, logísticas e operacionais.
 
 Busco consolidar minha carreira como Analista de Dados, combinando capacidade analítica, organização técnica e comunicação clara dos resultados.
 
@@ -28,9 +28,9 @@ Busco consolidar minha carreira como Analista de Dados, combinando capacidade an
 
 ## Experiência profissional
 
-### Estagiária em Análise de Dados — Expertizze Sucesso do Cliente
+### Estágio em Análise de Dados — Expertizze Sucesso do Cliente
 
-Atuo na organização e análise de dados voltados a pesquisas de satisfação, indicadores de desempenho e demandas de marketing.
+Na Expertizze, organizei e analisei dados de pesquisas de satisfação, indicadores de desempenho e demandas de marketing.
 
 - Estruturação e atualização dos dados da Pesquisa de Satisfação TSI.
 - Tratamento, padronização e consolidação com Power Query.
