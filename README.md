@@ -15,8 +15,8 @@ Busco consolidar minha carreira como Analista de Dados, combinando capacidade an
 ## Links
 
 <p>
-  <a href="https://www.linkedin.com/in/karol-antunes-silva-2b9236390/"><img src="assets/link-linkedin.svg" alt="LinkedIn — acessar perfil profissional" width="315"></a>
-  <a href="#projetos-em-destaque"><img src="assets/link-projects.svg" alt="Projetos em destaque — ver principais análises" width="315"></a>
+  <a href="https://www.linkedin.com/in/karol-antunes-silva-2b9236390/"><img src="assets/link-linkedin.svg" alt="LinkedIn - acessar perfil profissional" width="315"></a>
+  <a href="#projetos-em-destaque"><img src="assets/link-projects.svg" alt="Projetos em destaque - ver principais análises" width="315"></a>
 </p>
 
 ## Stack principal
@@ -28,7 +28,7 @@ Busco consolidar minha carreira como Analista de Dados, combinando capacidade an
 
 ## Experiência profissional
 
-### Estágio em Análise de Dados — Expertizze Sucesso do Cliente
+### Estágio em Análise de Dados - Expertizze Sucesso do Cliente
 
 Na Expertizze, organizei e analisei dados de pesquisas de satisfação, indicadores de desempenho e demandas de marketing.
 
@@ -86,8 +86,8 @@ A solução combina planilhas, transferência por CSV, banco relacional no Supab
 ## Projetos complementares
 
 <p>
-  <a href="https://github.com/karol123-CMD/projeto-sql-distribuidora-alpha"><img src="assets/complementary-distribuidora-alpha-v4.svg" alt="Distribuidora Alpha — modelagem relacional e consultas de negócio" width="315" loading="lazy"></a>
-  <a href="https://github.com/karol123-CMD/ai-commerce-readiness-mvp"><img src="assets/complementary-ai-commerce-v3.svg" alt="AI Commerce Readiness — automação e qualidade de anúncios" width="315" loading="lazy"></a>
+  <a href="https://github.com/karol123-CMD/projeto-sql-distribuidora-alpha"><img src="assets/complementary-distribuidora-alpha-v4.svg" alt="Distribuidora Alpha - modelagem relacional e consultas de negócio" width="315" loading="lazy"></a>
+  <a href="https://github.com/karol123-CMD/ai-commerce-readiness-mvp"><img src="assets/complementary-ai-commerce-v3.svg" alt="AI Commerce Readiness - automação e qualidade de anúncios" width="315" loading="lazy"></a>
 </p>
 
 ## Formação, certificação e liderança
@@ -96,7 +96,7 @@ A solução combina planilhas, transferência por CSV, banco relacional no Supab
 
 <sub><strong>F O R M A Ç Ã O</strong></sub>
 
-**Bacharelado em Sistemas de Informação — UNEX**
+**Bacharelado em Sistemas de Informação - UNEX**
 
 Quarto semestre
 
